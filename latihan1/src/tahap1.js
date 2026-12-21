@@ -17,7 +17,7 @@ const barang2 = {
 
 
 const barang3 = {
-    nama: "Meja",
+    nama: "Kursi",
     kode: "BRG003",
     kategori: "Meubel",
     harga: 250000,
