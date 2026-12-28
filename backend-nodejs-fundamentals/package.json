@@ -1,0 +1,11 @@
+{
+    "name": "backend-nodejs-fundamentals",
+    "version": "1.0.0",
+    "description": "Latihan dasar backend Node.js",
+    "type": "commonjs",
+    "scripts": {
+        "start": "node src/server.js",
+        "tahap1": "node src/async-practice.js",
+        "tahap2": "node src/file-practice.js"
+    }
+}
